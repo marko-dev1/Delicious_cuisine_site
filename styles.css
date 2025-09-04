@@ -1,0 +1,194 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    background-color: #f4f4f4;
+ }
+
+
+  header {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    min-height: 35vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+ .navbar ul {
+    list-style: none;
+    padding: 0;
+    display: inline;
+   
+ }
+
+ nav ul li {
+    display: inline;
+    margin: 0 10px;
+ }
+
+ nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+ }
+
+ nav ul li a:hover {
+    text-decoration: underline;
+ }
+    h1, h2 {
+        margin-bottom: 10px;
+    }
+    .hero{
+        height: 25vh;
+          text-align: center;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+          border-radius: 8px;
+    }
+    .hero .btn{
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.6rem 1.2rem;
+        color: #f0f0f0;
+        text-decoration: none;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+        letter-spacing: 3px;
+        color: burlywood;
+    }
+     .hero p{
+        font-size: 1.3rem;
+       font-family: cursive;
+       color: rgb(238, 78, 238);
+    }
+    button {
+        display: inline-block;
+        background-color: #0f981a9b;
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+        margin: 10px;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: 600;
+    }   
+
+    button:hover {
+        background-color: #45a049;
+        transform: scale(1.05);
+    }
+    .our-menu {
+       
+       
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .section-title{
+        margin:2rem ;
+        font-size: 2.5rem;
+        text-decoration: underline solid 5px red ;
+    }
+
+    .products{
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .product-menu{
+      background-color: rgb(240, 214, 180);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    border: 1px solid #f0f0f0;
+
+    }
+    .product-menu:hover{
+        transform:translateY(-5px);
+        
+    }
+    .product-img {
+        margin: 10px;
+       
+
+       
+    }
+    .product-description {
+        font-size: 0.9em;
+        color: #666;
+    }
+    .product-price {
+        font-weight: bold;
+        color: #333;
+    }   
+    .contact-us{
+        margin-left: 2.5rem;
+    }
+.about-us{
+    margin-left: 2.5rem;
+    margin-top: 2rem;
+}
+
+.about-content {
+    padding: 1rem;
+     width: 60rem;
+   display: flex;
+  margin: 40px 0 20px;
+   flex-direction: column;
+   align-items: flex-start;
+letter-spacing: 1.5px;
+font-size: 18px;
+
+}
+
+.footer{
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      height: 10vh;  
+      text-align: center;
+      margin-top: 2rem;
+      padding: 1.5rem;
+      
+    }
+
+@media screen and (max-width: 768px) {
+    .navbar ul {
+        display: block;
+        text-align: center;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
